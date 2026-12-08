@@ -478,7 +478,10 @@ section.home .container {
 
 .home .info {
   position: relative;
+  
   width: fit-content;
+  width: 100%;
+
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -492,7 +495,7 @@ section.home .container .text {
 }
 
 .home .container > div .home-bottom {
-  text-align: left;
+  /* text-align: left; */
   position: relative;
   top: 24px;
   -webkit-transform: translateY(20px);
@@ -503,7 +506,7 @@ section.home .container .text {
 }
 
 .home h2 {
-  text-align: left;
+  /* text-align: left; */
   font-size: 1.4em;
   font-weight: bold;
   font-weight: 600;
@@ -553,7 +556,7 @@ section.home .container .text {
 }
 
 .home h3 {
-  text-align: left;
+  /* text-align: left; */
   color: var(--bg-color);
   font-weight: 600;
   font-size: 1.5em;
@@ -603,7 +606,7 @@ section.home .container .text {
 
 .social-icons {
   display: flex;
-  justify-content: left;
+  justify-content: center;
 }
 
 .home .social-icons {
